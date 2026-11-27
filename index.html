@@ -8,6 +8,7 @@
   <meta name="citation_author" content="Hao, Shunyu">
   <meta name="citation_publication_date" content="2026/11/05">
   <meta name="citation_pdf_url" content="https://shunyu1001.github.io/gsc-gan-paper/Hao_Debiased_Counterfactual_Estimation.pdf">
+  <link rel="canonical" href="https://shunyu1001.github.io/gsc-gan-paper/">
   <title>Debiased Counterfactual Estimation · Shunyu Hao</title>
   <style>
     :root {
@@ -63,25 +64,39 @@
     section { border-top: 1px solid var(--border); margin-top: 2.15rem; padding-top: 1.35rem; }
     h2 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 .6rem; font-weight: 600; }
     section p { margin: 0; max-width: 68ch; }
+    section p + p { margin-top: .85rem; }
+    section a, footer a { color: var(--accent); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .affiliation { font-weight: 400; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); margin-top: 2.15rem; padding-top: 1rem; color: var(--muted); font-size: .875rem; }
+    footer p { margin: 0; }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <p class="author">Shunyu Hao</p>
+      <p class="author">Shunyu Hao <span class="affiliation">· University of Chicago</span></p>
       <h1>Debiased Counterfactual Estimation for Nonlinear Panel Factor Models</h1>
       <p class="subtitle">A Generative Deep Learning Approach</p>
       <p class="date">Working paper · <time datetime="2026-11-05">November 5, 2026</time></p>
       <nav class="files" aria-label="Paper and replication files">
         <a href="Hao_Debiased_Counterfactual_Estimation.pdf">Main paper (PDF)</a>
         <a href="Hao_Debiased_Counterfactual_Estimation_SI.pdf">Supplementary information (PDF)</a>
-        <a href="replication/gsc-gan-figure-table-replication-2026-11-05.zip">Figure and Table Replication (November 5, 2026 version)</a>
+        <a href="replication/gsc-gan-figure-table-materials-2026-11-27.zip">Figure and table materials (ZIP)</a>
       </nav>
     </header>
     <section aria-labelledby="abstract">
       <h2 id="abstract">Abstract</h2>
       <p>Panel methods such as generalized synthetic control use a linear factor model both to adjust for unobserved differences and to predict untreated outcomes. Predictions can fail when units respond nonlinearly to common conditions, even if the factors are estimated well. We keep factor-based adjustment and use generative adversarial networks for flexible prediction. For average effects on treated units, weighted control residuals correct prediction errors. For quantile effects, a separate regression and residual generator estimate the distribution of untreated outcomes. We establish identification and consistency and develop a framework for bootstrap inference. In simulations, the average-effect estimator is more accurate than augmented synthetic control, difference-in-differences, and synthetic difference-in-differences. When the covariate distribution shifts, its root mean squared error is 78 percent below generalized synthetic control’s. The distributional estimator recovers quantile effects more accurately overall than group-level distributional methods. An application to political connections during the 2008 financial crisis finds that connected firms’ returns exceed their estimated counterfactual most in the lower part of the distribution.</p>
     </section>
+    <section aria-labelledby="materials">
+      <h2 id="materials">Materials</h2>
+      <p>The paper presents DR-FGAN for average treatment effects and ETC-GAN for marginal quantile effects, with applications to political connections during the 2008 financial crisis and New York City’s School Renewal Program. The supplementary information contains proofs, implementation details, full simulation comparisons, application diagnostics, and the London electricity analysis.</p>
+      <p>The <a href="replication/gsc-gan-figure-table-materials-2026-11-27.zip">current figure and table package</a> includes the two algorithms, plotting code, saved estimates, and reference outputs for the current paper. It rebuilds the included displays from saved results without retraining the models. The README maps each file to its figure, table, or supplementary section and gives the reproduction steps.</p>
+    </section>
+    <footer>
+      <p>Materials updated <time datetime="2026-11-27">November 27, 2026</time>. The manuscript’s cover date remains November 5, 2026.</p>
+    </footer>
   </main>
 </body>
 </html>

@@ -1,0 +1,26 @@
+{
+  "materials_updated": "2026-11-27",
+  "manuscript_cover_date": "2026-11-05",
+  "source_revision": "67efd8c3a71084f9d8cd93c23e11e32129ac4978",
+  "checks": {
+    "overleaf_and_github_matching_files": 171,
+    "main_pdf": "Byte-identical to the current Overleaf download.",
+    "si_pdf": "Complete extracted text matches a fresh compilation of current sources, including current figure cross-references.",
+    "archive": "ZIP integrity and paths checked; saved-results reproduction scripts run without model training.",
+    "links": "All local page links resolve to included release files."
+  },
+  "files": {
+    "Hao_Debiased_Counterfactual_Estimation.pdf": {
+      "bytes": 798814,
+      "sha256": "c2e3db9116aeebc64d453902c1aefd6908fc711eff28b3375161009c2769b084"
+    },
+    "Hao_Debiased_Counterfactual_Estimation_SI.pdf": {
+      "bytes": 2328148,
+      "sha256": "51e6ce483e228a0ee086cd3fdffa26febcc4b0734e255c4a6f64239504995ac7"
+    },
+    "replication/gsc-gan-figure-table-materials-2026-11-27.zip": {
+      "bytes": 1566891,
+      "sha256": "02d6016ea1a10c3568838e1c4b405a8a58d5cedc92b90ba30579e70844f36991"
+    }
+  }
+}
